@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Simple Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h2>MyWebsite</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Welcome to My Website</h1>
+                <p>Creating amazing digital experiences</p>
+                <button class="cta-button" onclick="scrollToSection('about')">Learn More</button>
+            </div>
+            <div class="hero-animation">
+                <div class="floating-shape shape1"></div>
+                <div class="floating-shape shape2"></div>
+                <div class="floating-shape shape3"></div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Hello! I'm a passionate web developer who loves creating beautiful and functional websites. I enjoy working with modern technologies and bringing creative ideas to life.</p>
+                        <div class="skills">
+                            <h3>Skills</h3>
+                            <div class="skill-bars">
+                                <div class="skill">
+                                    <span>HTML/CSS</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="90%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill">
+                                    <span>JavaScript</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="85%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill">
+                                    <span>Design</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="75%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <div class="profile-card">
+                            <div class="card-content">
+                                <h3>Web Developer</h3>
+                                <p>Passionate about creating digital experiences</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2>My Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card" onclick="showProjectDetails('project1')">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <h3>E-commerce Website</h3>
+                                <p>A modern online store with shopping cart functionality</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card" onclick="showProjectDetails('project2')">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <h3>Portfolio Website</h3>
+                                <p>A responsive portfolio showcasing creative work</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card" onclick="showProjectDetails('project3')">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <h3>Weather App</h3>
+                                <p>A beautiful weather application with real-time data</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <h3>📧 Email</h3>
+                            <p>hello@example.com</p>
+                        </div>
+                        <div class="contact-item">
+                            <h3>📱 Phone</h3>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                        <div class="contact-item">
+                            <h3>📍 Location</h3>
+                            <p>New York, NY</p>
+                        </div>
+                    </div>
+                    <form class="contact-form" onsubmit="handleFormSubmit(event)">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                        <input type="email" id="email" placeholder="Your Email" required>
+                        <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+   
+
+    <!-- Modal for project details -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title">Project Title</h2>
+            <p id="modal-description">Project description will appear here.</p>
+        </div>
+    </div>
+
+
+
+
+    
+     <footer>
+        <div class="container">
+            <p>&copy; 2025 MyWebsite. Made with ❤️</p>
+            <div class="social-links">
+                <a href="#" onclick="showMessage('Social links coming soon!')">Twitter</a>
+                <a href="#" onclick="showMessage('Social links coming soon!')">LinkedIn</a>
+                <a href="#" onclick="showMessage('Social links coming soon!')">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
